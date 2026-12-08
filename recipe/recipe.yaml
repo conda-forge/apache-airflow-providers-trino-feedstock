@@ -1,6 +1,6 @@
 context:
   name: apache-airflow-providers-trino
-  version: "7.0.0"
+  version: "7.0.1"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/apache_airflow_providers_trino-${{ version }}.tar.gz
-  sha256: 04f68ca2f306e0f0965eddf27c287864e58bb2888998fb482360221d999fa5ef
+  sha256: 1704be7ea1e964c533f55fe13092a10bdb50fa59ef8601c6aa5b725449aa707b
 
 build:
   noarch: python
